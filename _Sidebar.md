@@ -6,4 +6,4 @@
    - Tech Stack
    - Block schemes
    - Function overview
-* How to download
+* [How to download](https://github.com/MIKafedzhiev20/KOH-Project/wiki/How-to-download)
