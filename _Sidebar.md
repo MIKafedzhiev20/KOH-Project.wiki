@@ -2,7 +2,7 @@
 * [About](https://github.com/MIKafedzhiev20/KOH-Project/wiki/About)
    - General concept
    - Our Team
-* Technical overview
+* [Technical overview](https://github.com/MIKafedzhiev20/KOH-Project/wiki/Technical-overview)
    - Tech Stack
    - Block schemes
    - Function overview
