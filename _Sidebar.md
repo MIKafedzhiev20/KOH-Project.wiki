@@ -1,3 +1,4 @@
+* [Home](https://github.com/MIKafedzhiev20/KOH-Project/wiki)
 * [About](https://github.com/MIKafedzhiev20/KOH-Project/wiki/About)
    - General concept
    - Our Team
