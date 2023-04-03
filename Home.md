@@ -2,7 +2,7 @@
     <img src="https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/logo/logo.png" alt="logo">
 </p>
 
-<h1 align = "center"> CHEMISTRY & BIOLOGY PROJECTS </h1>
+<h1 align = "center"> CHEMISTRY & BIOLOGY PROJECT </h1>
 
 ## Table of content:
 * [About](https://github.com/MIKafedzhiev20/KOH-Project/wiki/About)
