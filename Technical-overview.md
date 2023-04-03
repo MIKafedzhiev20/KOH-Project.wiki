@@ -22,4 +22,6 @@
 
 ## Block schemes
 
+<img src = "https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/README/block scheme.png" alt="Block scheme"/>
+
 ## Function overview
