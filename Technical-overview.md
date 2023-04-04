@@ -17,6 +17,7 @@
 ### Used tools for our documentation, presentation & communication:
 
 <img src = "https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/README/Word.png" alt="MS Word"/>
+<img src = "https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/README/Dox.png" alt="Doxygen"/>
 <img src = "https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/README/PP.png" alt="MS PowerPoint"/>
 <img src = "https://github.com/MIKafedzhiev20/KOH-Project/blob/main/KOH/assets/README/MT.png" alt="MS Teams"/>
 
